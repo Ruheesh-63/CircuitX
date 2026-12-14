@@ -95,3 +95,9 @@
 - https://firebase.google.com/docs/firestore/security/get-started
 - https://firebase.google.com/docs/firestore/manage-data/transactions
 - https://firebase.google.com/docs/projects/billing/firebase-pricing-plans
+
+## CircuitX 2.0 additions
+- Existing page structure, theme colours, typography, navigation and project cards are preserved.
+- Floating CircuitX AI assistant uses the same glass UI. It requires the secure Cloudflare Worker in `circuitx-ai-worker/` to be deployed and configured; provider keys are never stored in browser code.
+- Admin overview shows project count, contact message count and unread message count from the latest 100 Firestore records.
+- See `circuitx-ai-worker/README_TAMIL.md` for setup.
